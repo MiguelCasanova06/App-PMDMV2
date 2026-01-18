@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="nombre_app">FitTrack PRO</string>
+    <string name="version">Versión 2.0</string>
+
+    <!-- Pantalla Bienvenida -->
+    <string name="bienvenida_subtitulo">Tu compañero de entrenamiento\npersonal e inteligente</string>
+    <string name="boton_comenzar">Comenzar</string>
+
+    <!-- Pantalla Login -->
+    <string name="bienvenido">Bienvenido</string>
+    <string name="subtitulo_login">Inicia sesión para continuar</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="no_tienes_cuenta">¿No tienes cuenta?</string>
+    <string name="ya_tienes_cuenta">¿Ya tienes cuenta? </string>
+    <string name="registro_exitoso">Registro exitoso.  Revisa tu correo para confirmar. </string>
+    <string name="login_exitoso">¡Bienvenido de nuevo! </string>
+    <string name="error_login">Error al iniciar sesión.  Verifica tus datos. </string>
+    <string name="error_registro">Error al registrarse. Intenta de nuevo.</string>
+    <string name="campos_vacios">Por favor, rellena todos los campos</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Pantalla Menú -->
+    <string name="saludo">¡Hola!</string>
+    <string name="listo_entrenar">Listo para entrenar</string>
+    <string name="peso_actual">Peso actual</string>
+    <string name="sesiones">Sesiones</string>
+    <string name="ejercicios">Ejercicios</string>
+    <string name="registrar_peso">Registrar peso</string>
+    <string name="peso_corporal">Peso corporal</string>
+    <string name="progreso_diario">Registra tu progreso diario</string>
+    <string name="peso_en_kg">Peso en kg</string>
+    <string name="guardar_peso">Guardar peso</string>
+    <string name="peso_registrado">✓ Peso registrado:  %1$s kg</string>
+    <string name="peso_invalido">Introduce un peso válido</string>
+    <string name="entrenamiento">Entrenamiento</string>
+    <string name="empezar_entrenamiento">Empezar entrenamiento</string>
+    <string name="rutina_personalizada">Rutina personalizada del día</string>
+    <string name="unidad_kg">kg</string>
+    <string name="sin_datos">--</string>
+
+    <!-- Pantalla Entrenamiento -->
+    <string name="finalizar_entrenamiento">Finalizar Entrenamiento</string>
+    <string name="error_sesion">Error:  sesión no creada</string>
+    <string name="entrenamiento_guardado">Entrenamiento guardado</string>
+    <string name="sin_ejercicios">No hay ejercicios para guardar</string>
+    <string name="series">Series</string>
+    <string name="repeticiones">Reps</string>
+    <string name="peso">Peso</string>
+
+    <!-- Nombres de rutinas -->
+    <string name="rutina_pecho_triceps">Pecho y Tríceps</string>
+    <string name="rutina_espalda_biceps">Espalda y Bíceps</string>
+    <string name="rutina_piernas">Piernas</string>
+    <string name="rutina_hombros_abdominales">Hombros y Abdominales</string>
+    <string name="rutina_cuerpo_completo">Full Body</string>
+    <string name="rutina_variada">Rutina Variada</string>
+
+    <!-- Pantalla Calendario -->
+    <string name="calendario">Calendario</string>
+    <string name="historial_entrenamientos">Tu historial de entrenamientos</string>
+    <string name="total_dias">Total días</string>
+    <string name="racha_actual">Racha actual</string>
+    <string name="dias_entrenamiento">Días de entrenamiento</string>
+    <string name="sin_entrenamientos">Sin entrenamientos registrados</string>
+    <string name="primer_entrenamiento">¡Empieza hoy tu primer entrenamiento! </string>
+    <string name="minutos_corto">%1$d min</string>
+
+    <!-- Pantalla Resultados -->
+    <string name="resultados">Resultados</string>
+    <string name="tu_progreso">Tu progreso registrado</string>
+    <string name="entrenamientos">Entrenamientos</string>
+    <string name="pesos">Pesos</string>
+    <string name="sin_resultados">Sin resultados</string>
+    <string name="etiqueta_peso_corporal">Peso corporal</string>
+
+    <!-- Pantalla Acerca de -->
+    <string name="acerca_de">Info</string>
+    <string name="entrenador_personal">Tu compañero de entrenamiento personal</string>
+    <string name="funcionalidades">Funcionalidades</string>
+    <string name="func_peso_titulo">Registro de peso</string>
+    <string name="func_peso_desc">Controla tu peso corporal diariamente</string>
+    <string name="func_rutinas_titulo">Rutinas inteligentes</string>
+    <string name="func_rutinas_desc">Entrenamientos personalizados por día</string>
+    <string name="func_calendario_titulo">Calendario</string>
+    <string name="func_calendario_desc">Visualiza tu historial de actividad</string>
+    <string name="func_seguimiento_titulo">Seguimiento</string>
+    <string name="func_seguimiento_desc">Analiza tu progreso con estadísticas</string>
+    <string name="desarrollado_con">Desarrollado con</string>
+    <string name="derechos_reservados">2024 - Todos los derechos reservados</string>
+
+    <!-- Navegación -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_calendario">Calendario</string>
+    <string name="nav_resultados">Resultados</string>
+    <string name="nav_info">Info</string>
+</resources>
